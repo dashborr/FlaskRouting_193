@@ -21,7 +21,7 @@ def login():
       return render_template("login.html")
     return redirect(url_for("success", name=user))
 
-  # Jika /login diakses langsung via GET dengan query ?nm=...
+  # Jika /login diakses langsung via GET dengan query ?
   user = request.args.get("nm")
   if user:
     return redirect(url_for("success", name=user))
@@ -30,3 +30,4 @@ def login():
 
 if __name__ == "__main__":
   app.run(debug=True)
+
